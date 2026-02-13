@@ -1,0 +1,32 @@
+email: MHCS_Alumni 
+password: MHCS0010010
+
+
+
+
+Mary Help of Christians Seminary (MHCS-Alumni)
+
+Proposed Website Structure
+Dr. VCR & Ace Vergel
+Must-have pages/sections
+• Alumni Hub (Home / Main page) - reunion plans, announcements, directory sign-up, giving, featured alumni
+• Reconnect / Directory - update info form, batch reps, alumni chapters, "find my batch" links
+• Reunions & Events - schedules, committees, venue, sports activities, registration, FAQs
+• Give Back / Projects - scholarship/facility projects, targets, donation channels, transparency updates
+• News & Announcements - alumni and seminary updates (dated posts, short and clear)
+• Gallery - reunions, campus life, milestones, outreach, throwback photos
+• About MHCS - history, mission/vision, formation identity, rector/principal message (supporting page)
+• Programs & Formation - overview of formation stages, requirements, key activities
+• Admissions - step-by-step process, requirements, downloadable forms
+• Contact - alumni email, MHCS office details, map, inquiry form, social links
+Content checklist
+• MHCS logo (PNG) + school seal (optional)
+• Alumni logo/banner (optional, but helps branding)
+• 8-15 strong photos (alumni events, campus, chapel, students, activities)
+• Mission & Vision, short history, and rector/principal message
+• Programs/formation summary + key requirements (simple bullet list)
+• Admissions requirements & process + downloadable forms (PDF)
+• Alumni details: reunion date(s), host batch, committees, chapter contacts
+• Giving details: projects, targets, bank/Cash/PayPal, acknowledgment process
+• Official contact info: address, email, phone, office hours
+• Official links: Facebook page/group, Google Form (directory/signup), Google Drive folder

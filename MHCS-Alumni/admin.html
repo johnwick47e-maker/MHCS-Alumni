@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MHCS Alumni - Admin Dashboard">
+    <title>Admin Dashboard - MHCS Alumni</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="admin-sidebar" id="adminSidebar">
+        <div class="sidebar-header">
+            <div class="logo-admin" style="display: flex; align-items: center; gap: 1rem;">
+                <img src="assets/logo mhcs.png" alt="MHCS Logo" style="height: 50px; width: 50px; border-radius: 8px;">
+                <div>
+                    <h3 style="margin: 0; font-size: 0.85rem; color: #666;">MHCS</h3>
+                    <h2 style="margin: 0;">Admin Panel</h2>
+                </div>
+            </div>
+            <button class="sidebar-toggle" id="sidebarToggle">☰</button>
+        </div>
+
+        <nav class="admin-nav">
+            <ul>
+                <li><a href="#dashboard" class="nav-item active" data-section="dashboard">
+                    <span class="icon">📊</span>
+                    <span class="label">Dashboard</span>
+                </a></li>
+                <li><a href="#users" class="nav-item" data-section="users">
+                    <span class="icon">👥</span>
+                    <span class="label">Manage Users</span>
+                </a></li>
+                <li><a href="#directory" class="nav-item" data-section="directory">
+                    <span class="icon">📋</span>
+                    <span class="label">Alumni Directory</span>
+                </a></li>
+                <li><a href="#news" class="nav-item" data-section="news">
+                    <span class="icon">📰</span>
+                    <span class="label">News & Updates</span>
+                </a></li>
+                <li><a href="#events" class="nav-item" data-section="events">
+                    <span class="icon">🎉</span>
+                    <span class="label">Events & Reunions</span>
+                </a></li>
+                <li><a href="#gallery" class="nav-item" data-section="gallery">
+                    <span class="icon">🖼️</span>
+                    <span class="label">Gallery Management</span>
+                </a></li>
+                <li><a href="#donations" class="nav-item" data-section="donations">
+                    <span class="icon">💰</span>
+                    <span class="label">Donations</span>
+                </a></li>
+                <li><a href="#contact" class="nav-item" data-section="contact">
+                    <span class="icon">📧</span>
+                    <span class="label">Contact Messages</span>
+                </a></li>
+                <li><a href="#settings" class="nav-item" data-section="settings">
+                    <span class="icon">⚙️</span>
+                    <span class="label">Settings</span>
+                </a></li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <button class="btn-logout" id="logoutBtn">Logout</button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="admin-main">
+        <!-- Header -->
+        <header class="admin-header">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle">☰</button>
+                <h1 id="pageTitle">Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <div class="admin-user">
+                    <img src="assets/logo mhcs.png" alt="MHCS Logo" class="user-avatar" style="border-radius: 50%; object-fit: cover;">
+                    <div class="user-info">
+                        <p class="user-name">Admin User</p>
+                        <p class="user-role">Administrator</p>
+                    </div>
+                    <button class="user-menu-btn">▼</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section class="content-section" id="dashboard-section">
+            <div class="dashboard-grid">
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #3498db;">👥</div>
+                    <div class="stat-content">
+                        <h3>Total Users</h3>
+                        <p class="stat-number">1,284</p>
+                        <span class="stat-change positive">+12% this month</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #2ecc71;">📰</div>
+                    <div class="stat-content">
+                        <h3>News Posts</h3>
+                        <p class="stat-number">47</p>
+                        <span class="stat-change neutral">8 new this month</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #f39c12;">💰</div>
+                    <div class="stat-content">
+                        <h3>Total Donations</h3>
+                        <p class="stat-number">$52,840</p>
+                        <span class="stat-change positive">+23% this month</span>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon" style="background: #e74c3c;">📧</div>
+                    <div class="stat-content">
+                        <h3>Messages</h3>
+                        <p class="stat-number">29</p>
+                        <span class="stat-change neutral">5 unread</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-content">
+                <div class="recent-activity">
+                    <h2>Recent Activity</h2>
+                    <div class="activity-list">
+                        <div class="activity-item">
+                            <div class="activity-icon">✅</div>
+                            <div class="activity-info">
+                                <p class="activity-title">New user registration</p>
+                                <span class="activity-time">2 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">📝</div>
+                            <div class="activity-info">
+                                <p class="activity-title">News article published</p>
+                                <span class="activity-time">4 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon">💳</div>
+                            <div class="activity-info">
+                                <p class="activity-title">New donation received</p>
+                                <span class="activity-time">6 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <h2>Quick Actions</h2>
+                    <div class="actions-grid">
+                        <button class="action-btn" data-section="news">
+                            <span class="action-icon">📝</span>
+                            <span>New Post</span>
+                        </button>
+                        <button class="action-btn" data-section="events">
+                            <span class="action-icon">🎉</span>
+                            <span>New Event</span>
+                        </button>
+                        <button class="action-btn" data-section="gallery">
+                            <span class="action-icon">➕</span>
+                            <span>Upload Image</span>
+                        </button>
+                        <button class="action-btn" data-section="users">
+                            <span class="action-icon">➕</span>
+                            <span>Add User</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Users Management Section -->
+        <section class="content-section" id="users-section" style="display: none;">
+            <div class="section-header">
+                <h2>Manage Users</h2>
+                <button class="btn-primary" id="addUserBtn">+ Add New User</button>
+            </div>
+            <div class="table-container">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Batch</th>
+                            <th>Joined</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>John Doe</td>
+                            <td>john@example.com</td>
+                            <td>2020</td>
+                            <td>Jan 15, 2024</td>
+                            <td><span class="badge active">Active</span></td>
+                            <td>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Jane Smith</td>
+                            <td>jane@example.com</td>
+                            <td>2018</td>
+                            <td>Dec 20, 2023</td>
+                            <td><span class="badge active">Active</span></td>
+                            <td>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Directory Management Section -->
+        <section class="content-section" id="directory-section" style="display: none;">
+            <div class="section-header">
+                <h2>Alumni Directory</h2>
+                <button class="btn-primary" id="exportDirectoryBtn">📥 Export Directory</button>
+            </div>
+            <div class="table-container">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Batch</th>
+                            <th>Email</th>
+                            <th>Profession</th>
+                            <th>Location</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Maria Santos</td>
+                            <td>2024</td>
+                            <td>maria.santos@email.com</td>
+                            <td>Doctor</td>
+                            <td>Manila, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Jose Cruz</td>
+                            <td>2014</td>
+                            <td>jose.cruz@email.com</td>
+                            <td>Engineer</td>
+                            <td>Quezon City, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ana Garcia</td>
+                            <td>2004</td>
+                            <td>ana.garcia@email.com</td>
+                            <td>Teacher</td>
+                            <td>Makati, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Ramon Lopez</td>
+                            <td>2019</td>
+                            <td>ramon.lopez@email.com</td>
+                            <td>Businessman</td>
+                            <td>Pasig, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Teresa Gonzales</td>
+                            <td>2009</td>
+                            <td>teresa.gonzales@email.com</td>
+                            <td>Lawyer</td>
+                            <td>Manila, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Miguel Santos</td>
+                            <td>2015</td>
+                            <td>miguel.santos@email.com</td>
+                            <td>Accountant</td>
+                            <td>Cebu, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Patricia Reyes</td>
+                            <td>2012</td>
+                            <td>patricia.reyes@email.com</td>
+                            <td>Doctor</td>
+                            <td>Singapore</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Victor Martinez</td>
+                            <td>2008</td>
+                            <td>victor.martinez@email.com</td>
+                            <td>Engineer</td>
+                            <td>BGC, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Isabella Fernandez</td>
+                            <td>2018</td>
+                            <td>isabella.fernandez@email.com</td>
+                            <td>Architect</td>
+                            <td>Barcelona, Spain</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Juan Dela Cruz</td>
+                            <td>2020</td>
+                            <td>juan.delacruz@email.com</td>
+                            <td>Nurse</td>
+                            <td>Manila, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Rosa Medina</td>
+                            <td>2016</td>
+                            <td>rosa.medina@email.com</td>
+                            <td>Software Developer</td>
+                            <td>Davao, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Carlos Rodriguez</td>
+                            <td>2011</td>
+                            <td>carlos.rodriguez@email.com</td>
+                            <td>Business Manager</td>
+                            <td>Makati, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Laura Fernandez</td>
+                            <td>2022</td>
+                            <td>laura.fernandez@email.com</td>
+                            <td>Marketing Manager</td>
+                            <td>Quezon City, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Fernando Santos</td>
+                            <td>2010</td>
+                            <td>fernando.santos@email.com</td>
+                            <td>Physician</td>
+                            <td>Manila, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Monica Reyes</td>
+                            <td>2017</td>
+                            <td>monica.reyes@email.com</td>
+                            <td>Counselor</td>
+                            <td>Antipolo, PH</td>
+                            <td>
+                                <button class="btn-action view">View</button>
+                                <button class="btn-action edit">Edit</button>
+                                <button class="btn-action delete">Delete</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- News Management Section -->
+        <section class="content-section" id="news-section" style="display: none;">
+            <div class="section-header">
+                <h2>News & Updates</h2>
+                <button class="btn-primary" id="addNewsBtn">+ Create Post</button>
+            </div>
+            <div class="news-list">
+                <div class="news-item">
+                    <div class="news-header">
+                        <h3>Class of 2024 Reunion Confirmed</h3>
+                        <span class="news-date">Feb 10, 2026</span>
+                    </div>
+                    <p class="news-preview">Join us for an unforgettable evening as we celebrate the achievements and memories of the Class of 2024...</p>
+                    <div class="news-actions">
+                        <button class="btn-action edit">Edit</button>
+                        <button class="btn-action delete">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Management Section -->
+        <section class="content-section" id="events-section" style="display: none;">
+            <div class="section-header">
+                <h2>Events & Reunions</h2>
+                <button class="btn-primary" id="addEventBtn">+ Create Event</button>
+            </div>
+            <div class="events-list">
+                <div class="event-card">
+                    <div class="event-date">
+                        <span class="month">FEB</span>
+                        <span class="day">28</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Batch 2020 Reunion</h3>
+                        <p class="event-location">📍 Manila Convention Center</p>
+                        <p class="event-time">⏰ 6:00 PM - 11:00 PM</p>
+                    </div>
+                    <div class="event-actions">
+                        <button class="btn-action edit">Edit</button>
+                        <button class="btn-action delete">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Management Section -->
+        <section class="content-section" id="gallery-section" style="display: none;">
+            <div class="section-header">
+                <h2>Gallery Management</h2>
+                <button class="btn-primary" id="uploadImageBtn">+ Upload Images</button>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://via.placeholder.com/200" alt="Gallery Image">
+                    <div class="gallery-overlay">
+                        <button class="btn-action delete">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Donations Section -->
+        <section class="content-section" id="donations-section" style="display: none;">
+            <div class="section-header">
+                <h2>Donations</h2>
+                <div style="display: flex; gap: 1rem; align-items: center;">
+                    <label style="font-size: 14px; font-weight: 600;">Display Currency:</label>
+                    <select id="currencySelector" style="padding: 0.5rem 1rem; border: 1px solid #ddd; border-radius: 8px; cursor: pointer; background: white; color: #333; font-weight: 500;">
+                        <option value="PHP">₱ Philippine Peso (PHP)</option>
+                        <option value="USD">$ US Dollar (USD)</option>
+                    </select>
+                </div>
+            </div>
+            <div class="table-container">
+                <table class="admin-table" style="width: 100%;">
+                    <thead>
+                        <tr>
+                            <th>Donor Name</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Purpose</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Maria Santos</td>
+                            <td class="donation-amount" data-php="25000" data-usd="500">₱25,000</td>
+                            <td>Feb 10, 2026</td>
+                            <td>Scholarship Fund</td>
+                            <td><span class="badge received" data-status="received">Received</span></td>
+                            <td>
+                                <button class="btn-donation-toggle" data-status="received" style="background: #00a84f; color: white; padding: 0.4rem 1rem; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 12px; transition: all 0.3s;">✓ Receive</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Carlos Reyes</td>
+                            <td class="donation-amount" data-php="15000" data-usd="300">₱15,000</td>
+                            <td>Feb 8, 2026</td>
+                            <td>Building Fund</td>
+                            <td><span class="badge pending" data-status="pending">Cannot Receive</span></td>
+                            <td>
+                                <button class="btn-donation-toggle" data-status="pending" style="background: #ff9800; color: white; padding: 0.4rem 1rem; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 12px; transition: all 0.3s;">✕ Cannot Receive</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Anna Lopez</td>
+                            <td class="donation-amount" data-php="50000" data-usd="1000">$1,000</td>
+                            <td>Feb 5, 2026</td>
+                            <td>Scholarship Fund</td>
+                            <td><span class="badge received" data-status="received">Received</span></td>
+                            <td>
+                                <button class="btn-donation-toggle" data-status="received" style="background: #00a84f; color: white; padding: 0.4rem 1rem; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; font-size: 12px; transition: all 0.3s;">✓ Receive</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div style="margin-top: 2rem; padding: 2rem; background: linear-gradient(135deg, rgba(0, 76, 184, 0.1) 0%, rgba(0, 102, 255, 0.08) 100%); border-radius: 12px; border: 1px solid rgba(0, 76, 184, 0.2);">
+                <h3 style="color: #004db8; margin-bottom: 1rem; font-size: 1.1rem;">Donation Statistics</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div style="padding: 1rem; background: white; border-radius: 8px; text-align: center;">
+                        <p style="color: #999; font-size: 12px; margin-bottom: 0.5rem;">Total Donations (PHP)</p>
+                        <p style="color: #004db8; font-size: 1.8rem; font-weight: 700;">₱90,000</p>
+                    </div>
+                    <div style="padding: 1rem; background: white; border-radius: 8px; text-align: center;">
+                        <p style="color: #999; font-size: 12px; margin-bottom: 0.5rem;">Total Donations (USD)</p>
+                        <p style="color: #004db8; font-size: 1.8rem; font-weight: 700;">$1,800</p>
+                    </div>
+                    <div style="padding: 1rem; background: white; border-radius: 8px; text-align: center;">
+                        <p style="color: #999; font-size: 12px; margin-bottom: 0.5rem;">Donations Received</p>
+                        <p style="color: #00a84f; font-size: 1.8rem; font-weight: 700;">2</p>
+                    </div>
+                    <div style="padding: 1rem; background: white; border-radius: 8px; text-align: center;">
+                        <p style="color: #999; font-size: 12px; margin-bottom: 0.5rem;">Cannot Receive</p>
+                        <p style="color: #ff9800; font-size: 1.8rem; font-weight: 700;">1</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Messages Section -->
+        <section class="content-section" id="contact-section" style="display: none;">
+            <div class="section-header">
+                <h2>Contact Messages</h2>
+            </div>
+            <div class="messages-list">
+                <div class="message-item">
+                    <div class="message-header">
+                        <h3>Contact Query</h3>
+                        <span class="message-date">Feb 10, 2026</span>
+                    </div>
+                    <p class="message-from"><strong>From:</strong> John Doe (john@example.com)</p>
+                    <p class="message-content">I am interested in attending the Class of 2024 reunion. Can you provide more details?</p>
+                    <div class="message-actions">
+                        <button class="btn-action reply">Reply</button>
+                        <button class="btn-action delete">Delete</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings Section -->
+        <section class="content-section" id="settings-section" style="display: none;">
+            <div class="section-header">
+                <h2>Admin Settings</h2>
+            </div>
+            <div class="settings-container">
+                <div class="settings-group">
+                    <h3>Account Settings</h3>
+                    <div class="setting-item">
+                        <label>Email</label>
+                        <input type="email" value="admin@mhcs.edu.ph">
+                    </div>
+                    <div class="setting-item">
+                        <label>Current Password</label>
+                        <input type="password" value="">
+                    </div>
+                    <button class="btn-primary">Update Account</button>
+                </div>
+
+                <div class="settings-group">
+                    <h3>Site Settings</h3>
+                    <div class="setting-item">
+                        <label>Site Title</label>
+                        <input type="text" value="MHCS Alumni Portal">
+                    </div>
+                    <div class="setting-item">
+                        <label>Maintenance Mode</label>
+                        <label class="toggle-switch">
+                            <input type="checkbox">
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                    <button class="btn-primary">Save Settings</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/admin.js"></script>
+    
+    <!-- Fallback Directory Access & Display Toggle -->
+    <script>
+        // Ensure all content sections can be toggled
+        document.addEventListener('DOMContentLoaded', function() {
+            const navItems = document.querySelectorAll('.nav-item');
+            const contentSections = document.querySelectorAll('.content-section');
+
+            navItems.forEach(item => {
+                item.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const sectionId = this.getAttribute('data-section');
+                    
+                    // Hide all sections
+                    contentSections.forEach(section => {
+                        section.style.display = 'none';
+                    });
+                    
+                    // Remove active class from all nav items
+                    navItems.forEach(nav => {
+                        nav.classList.remove('active');
+                    });
+                    
+                    // Show selected section
+                    const targetSection = document.getElementById(sectionId + '-section');
+                    if (targetSection) {
+                        targetSection.style.display = 'block';
+                    }
+                    
+                    // Add active class to clicked item
+                    this.classList.add('active');
+                    
+                    // Update page title
+                    const titleMap = {
+                        'dashboard': 'Dashboard',
+                        'users': 'Manage Users',
+                        'directory': 'Alumni Directory',
+                        'news': 'News & Updates',
+                        'events': 'Events & Reunions',
+                        'gallery': 'Gallery Management',
+                        'donations': 'Donations',
+                        'contact': 'Contact Messages',
+                        'settings': 'Settings'
+                    };
+                    document.getElementById('pageTitle').textContent = titleMap[sectionId] || 'Dashboard';
+                });
+            });
+        });
+        
+        // Direct access to directory if needed
+        window.openDirectory = function() {
+            document.querySelectorAll('.content-section').forEach(s => s.style.display = 'none');
+            const dirSection = document.getElementById('directory-section');
+            if (dirSection) {
+                dirSection.style.display = 'block';
+            }
+            document.getElementById('pageTitle').textContent = 'Alumni Directory';
+            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+            const dirNav = document.querySelector('[data-section="directory"]');
+            if (dirNav) {
+                dirNav.classList.add('active');
+            }
+        };
+        
+        // Make directory accessible from URL hash
+        if (window.location.hash === '#directory') {
+            window.addEventListener('load', window.openDirectory);
+        }
+    </script>
+</body>
+</html>

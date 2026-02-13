@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery - MHCS Alumni</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/visibility-fix.css">
+    <link rel="stylesheet" href="../css/responsive-enhanced.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="../index.html" class="logo">MHCS Alumni</a>
+            <ul class="nav-links">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#reunions">Reunions</a></li>
+                <li><a href="../index.html#giving">Give Back</a></li>
+                <li><a href="../index.html#gallery" class="active">Gallery</a></li>
+                <li><a href="../index.html#news">News</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <a href="#" class="cta-button">Upload Photos</a>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section style="background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue)); color: white; padding: 4rem 2rem; padding-top: calc(4rem + 70px);">
+        <div class="container" style="text-align: center;">
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Photo Gallery</h1>
+            <p style="font-size: 1.2rem; opacity: 0.9;">Explore memorable moments from MHCS and alumni events</p>
+        </div>
+    </section>
+
+    <section class="light-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>Photo Categories</h2>
+                <p>Browse photos by category to relive special moments</p>
+            </div>
+
+            <div class="grid">
+                <div class="card fade-in-section">
+                    <h3 class="card-title">Campus Life</h3>
+                    <p class="card-text">Daily moments from seminary life, study sessions, and campus activities that make MHCS special.</p>
+                    <p style="color: var(--accent-blue); font-weight: 600;">120 photos</p>
+                </div>
+                <div class="card fade-in-section">
+                    <h3 class="card-title">Chapel & Spiritual</h3>
+                    <p class="card-text">Sacred moments from chapel services, masses, and spiritual retreats that define our faith community.</p>
+                    <p style="color: var(--accent-blue); font-weight: 600;">88 photos</p>
+                </div>
+                <div class="card fade-in-section">
+                    <h3 class="card-title">Graduations</h3>
+                    <p class="card-text">Celebrating the achievements of our graduates as they begin their journeys in service and ministry.</p>
+                    <p style="color: var(--accent-blue); font-weight: 600;">76 photos</p>
+                </div>
+                <div class="card fade-in-section">
+                    <h3 class="card-title">Reunions & Events</h3>
+                    <p class="card-text">Memorable gatherings as alumni reconnect, celebrate, and strengthen bonds across the years.</p>
+                    <p style="color: var(--accent-blue); font-weight: 600;">143 photos</p>
+                </div>
+                <div class="card fade-in-section">
+                    <h3 class="card-title">Sports & Activities</h3>
+                    <p class="card-text">Action-packed moments from tournaments, games, and recreational activities that build community spirit.</p>
+                    <p style="color: var(--accent-blue); font-weight: 600;">95 photos</p>
+                </div>
+                <div class="card fade-in-section">
+                    <h3 class="card-title">Throwback Photos</h3>
+                    <p class="card-text">Historical photos from MHCS throughout the decades, documenting our growth and evolution.</p>
+                    <p style="color: var(--accent-blue); font-weight: 600;">64 photos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="white-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>Browse Our Gallery</h2>
+                <p>Filter by category to find moments you love</p>
+            </div>
+
+            <div style="display: flex; gap: 1rem; margin-bottom: 3rem; flex-wrap: wrap; justify-content: center; align-items: center;">
+                <button class="btn btn-primary" data-filter="all" style="border-radius: 50px; padding: 0.75rem 2rem; font-weight: 600; transition: all 0.3s;">All Photos</button>
+                <button class="btn btn-secondary" data-filter="campus" style="border-radius: 50px; padding: 0.75rem 1.75rem; font-weight: 600; transition: all 0.3s;">Campus Life</button>
+                <button class="btn btn-secondary" data-filter="chapel" style="border-radius: 50px; padding: 0.75rem 1.75rem; font-weight: 600; transition: all 0.3s;">Chapel</button>
+                <button class="btn btn-secondary" data-filter="graduations" style="border-radius: 50px; padding: 0.75rem 1.75rem; font-weight: 600; transition: all 0.3s;">Graduations</button>
+                <button class="btn btn-secondary" data-filter="reunions" style="border-radius: 50px; padding: 0.75rem 1.75rem; font-weight: 600; transition: all 0.3s;">Reunions</button>
+                <button class="btn btn-secondary" data-filter="sports" style="border-radius: 50px; padding: 0.75rem 1.75rem; font-weight: 600; transition: all 0.3s;">Sports</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in-section" data-category="campus">
+                    <div style="background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">📸</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Campus Lecture Hall</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="chapel">
+                    <div style="background: linear-gradient(135deg, var(--secondary-blue), var(--primary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">⛪</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Chapel at Sunrise</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="graduations">
+                    <div style="background: linear-gradient(135deg, var(--accent-blue), var(--primary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">🎓</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Class of 2024 Graduation</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="reunions">
+                    <div style="background: linear-gradient(135deg, var(--secondary-blue), var(--accent-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">🎉</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Class Reunion 2024</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="sports">
+                    <div style="background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">⚽</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Football Tournament</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="campus">
+                    <div style="background: linear-gradient(135deg, var(--accent-blue), var(--secondary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">📚</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Library Study Area</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="chapel">
+                    <div style="background: linear-gradient(135deg, var(--secondary-blue), var(--light-accent)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">✨</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Christmas Vigil Mass</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="campus">
+                    <div style="background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">🏛️</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Seminary Building</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="sports">
+                    <div style="background: linear-gradient(135deg, var(--accent-blue), var(--light-accent)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">🏀</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Basketball Game</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="reunions">
+                    <div style="background: linear-gradient(135deg, var(--secondary-blue), var(--primary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">🍽️</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Alumni Dinner Event</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="graduations">
+                    <div style="background: linear-gradient(135deg, var(--primary-blue), var(--light-accent)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">👨‍🎓</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Graduation Day 2023</div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in-section" data-category="campus">
+                    <div style="background: linear-gradient(135deg, var(--accent-blue), var(--secondary-blue)); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; font-size: 3rem;">🌳</div>
+                    <div class="gallery-overlay">
+                        <div class="gallery-overlay-text">Seminary Gardens</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="white-bg">
+        <div class="container">
+            <div class="section-title">
+                <h2>Share Your Photos</h2>
+                <p>Do you have memorable MHCS photos? We'd love to add them to our gallery!</p>
+            </div>
+
+            <div class="card" style="max-width: 600px; margin: 0 auto;">
+                <h3 class="card-title">Upload Your Photos</h3>
+                <form id="photo-upload">
+                    <div class="form-group">
+                        <label for="photo-title">Photo Title *</label>
+                        <input type="text" id="photo-title" name="title" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="photo-category">Category *</label>
+                        <select id="photo-category" name="category" required>
+                            <option value="">Select a category</option>
+                            <option value="campus">Campus Life</option>
+                            <option value="chapel">Chapel & Spiritual</option>
+                            <option value="graduations">Graduations</option>
+                            <option value="reunions">Reunions & Events</option>
+                            <option value="sports">Sports & Activities</option>
+                            <option value="throwback">Throwback Photos</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="photo-description">Description</label>
+                        <textarea id="photo-description" name="description" placeholder="Tell us about this photo..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="photo-year">Year Taken</label>
+                        <input type="number" id="photo-year" name="year" min="1950" max="2099">
+                    </div>
+                    <div class="form-group">
+                        <label for="your-name">Your Name *</label>
+                        <input type="text" id="your-name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="your-email">Your Email *</label>
+                        <input type="email" id="your-email" name="email" required>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Upload Photo</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>MHCS Alumni</h3>
+                <p>Connecting our global community of graduates.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com" class="social-link">f</a>
+                    <a href="https://www.twitter.com" class="social-link">𝕏</a>
+                    <a href="https://www.instagram.com" class="social-link">📷</a>
+                    <a href="https://www.youtube.com" class="social-link">▶</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="directory.html">Directory</a></li>
+                    <li><a href="reunions.html">Reunions</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="contact.html">Report an Issue</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Mary Help of Christians Seminary Alumni. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
